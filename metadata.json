@@ -1,0 +1,6 @@
+{
+  "name": "Live Message",
+  "description": "Lightweight animated drawing pad modeled after Samsung Experience Live Message for creating glowing, sparkling GIF messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
